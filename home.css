@@ -1,0 +1,116 @@
+.home{--max:1120px}
+.home .nav{align-items:center}
+.home .nav-links{align-items:center}
+.home .nav-download{
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  padding:0 16px;border:1px solid var(--green);border-radius:10px;
+  color:#f5f7f6;background:#006849;font-weight:700
+}
+.home .nav-download:hover{background:#007d58}
+.home-main{padding-top:44px;padding-bottom:80px}
+.home .hero{
+  display:grid;grid-template-columns:1.05fr 1fr;gap:54px;
+  align-items:center;padding:32px 0 64px
+}
+.app-lockup{display:flex;align-items:center;gap:16px;margin-bottom:30px}
+.app-lockup img{display:block;border:1px solid var(--line);border-radius:16px;flex:none}
+.home .eyebrow{font-size:.875rem;margin:0 0 8px}
+.free-label{display:inline-block;color:#d8e7df;font-size:1rem}
+.home h1{font-size:clamp(3.25rem,6.1vw,5.5rem);line-height:1.02;margin-bottom:24px}
+.home .hero-copy{font-size:1.125rem;line-height:1.65;margin-bottom:28px;max-width:34rem}
+.home .actions{align-items:center;gap:16px}
+.app-store-link{display:inline-flex;flex:none;border-radius:10px;line-height:0}
+.app-store-link img{display:block;width:180px;height:60px}
+.home .explore-link{min-height:52px;font-size:1rem}
+.download-note{font-size:.9375rem;color:var(--muted);margin:16px 0 0}
+.hero-art{display:flex;align-items:center;justify-content:center;gap:16px;min-width:0;padding:16px 4px}
+.hero-shot{
+  display:block;width:calc(50% - 8px);max-width:210px;height:auto;
+  border-radius:18px;box-shadow:0 20px 55px rgba(0,0,0,.35)
+}
+.hero-shot-first{transform:translateY(-16px)}
+.hero-shot-second{transform:translateY(20px)}
+.championships{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0}
+.championships p{font-size:.9375rem;color:var(--muted);margin:0 0 14px}
+.championships ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px 12px}
+.championships li{font-size:1rem;color:#e4ebe7;border:1px solid var(--line);border-radius:8px;padding:6px 12px;background:var(--panel)}
+.screenshots-section{margin-top:80px;scroll-margin-top:110px}
+.section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:12px}
+.section-heading h2,.download-panel h2{font-size:clamp(1.75rem,3.5vw,2.5rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 12px}
+.section-heading p:not(.eyebrow){font-size:1.0625rem;color:var(--muted);margin:0}
+.gallery-controls{display:flex;gap:10px;flex:none}
+.gallery-controls[hidden]{display:none}
+.gallery-controls button{
+  min-height:44px;padding:8px 16px;border:1px solid #344039;border-radius:10px;
+  background:var(--panel);color:var(--text);
+  font-family:inherit;font-size:.9375rem;font-weight:600;line-height:1.4;cursor:pointer
+}
+.gallery-controls button:hover:not(:disabled){border-color:var(--green-soft);background:#16221b}
+.gallery-controls button:disabled{opacity:.42;cursor:default}
+.gallery-help{font-size:.875rem;color:var(--muted);margin:18px 0}
+.screenshot-gallery{
+  display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 60px)/4);
+  gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:2px;
+  overscroll-behavior-x:contain;padding:4px 2px 18px;scrollbar-color:#426451 var(--panel)
+}
+.screenshot-gallery figure{margin:0;min-width:0;scroll-snap-align:start}
+.screenshot-gallery figure>a{display:block;line-height:0;border-radius:16px;overflow:hidden;background:var(--panel)}
+.screenshot-gallery img{display:block;width:100%;height:auto;aspect-ratio:1206/2622}
+.screenshot-gallery figcaption{font-size:1rem;font-weight:600;padding-top:14px}
+.coverage-note{font-size:.875rem;color:var(--muted);margin:18px 0 0}
+.download-panel{
+  display:flex;justify-content:space-between;align-items:center;gap:24px;
+  padding:36px 40px;margin-top:72px;border:1px solid #254b39;border-radius:20px;
+  background:linear-gradient(120deg,#103526,#0d1712)
+}
+.download-panel h2{font-size:clamp(1.75rem,3vw,2.25rem)}
+.download-panel p{font-size:1.0625rem;color:#cadbd1;margin:0}
+.information-section{margin-top:72px}
+.information-section>h2{font-size:1.5rem;letter-spacing:-.02em;margin:0}
+.home .information-grid{margin-top:24px}
+.information-grid h3{font-size:1.125rem;margin:0 0 8px}
+.home .card p{font-size:.9375rem}
+.home .footer{font-size:.875rem}
+.home .footer-links{flex-wrap:wrap;gap:12px 18px}
+.home :focus-visible{outline:3px solid #24e8aa;outline-offset:5px}
+.skip-link{position:fixed;left:18px;top:-100px;z-index:30;background:#f5f7f6;color:#07150d;padding:10px 16px;border-radius:8px;font-weight:700}
+.skip-link:focus{top:12px}
+@media(max-width:1024px){
+  .home .hero{gap:30px}
+  .screenshot-gallery{grid-auto-columns:calc((100% - 40px)/3)}
+}
+@media(max-width:860px){
+  .home-main{padding-top:28px}
+  .home .hero{grid-template-columns:1fr;gap:32px;padding-top:12px;padding-bottom:48px}
+  .home h1{font-size:clamp(3.25rem,10vw,5rem)}
+  .home .hero-copy{max-width:39rem}
+  .hero-art{width:min(100%,440px);justify-self:center;padding:0}
+  .hero-shot-first,.hero-shot-second{transform:none}
+}
+@media(max-width:640px){
+  .home .nav{padding:14px 20px}
+  .home-main{padding-left:20px;padding-right:20px;padding-bottom:56px}
+  .home .hero{gap:30px}
+  .app-lockup{gap:12px;margin-bottom:24px}
+  .app-lockup img{width:56px;height:56px;border-radius:14px}
+  .home .eyebrow{letter-spacing:.1em}
+  .home .hero-copy{font-size:1.0625rem}
+  .home .actions{gap:12px}
+  .home .explore-link{min-height:50px;padding:0 14px;font-size:.9375rem}
+  .app-store-link img{width:165px;height:55px}
+  .hero-art{gap:12px;width:100%;max-width:410px}
+  .hero-shot{width:calc(50% - 6px);border-radius:14px}
+  .championships{padding:24px 0}
+  .championships ul{gap:8px}
+  .championships li{font-size:.9375rem;padding:5px 10px}
+  .screenshots-section{margin-top:52px;scroll-margin-top:100px}
+  .section-heading{align-items:flex-start;flex-direction:column;gap:18px}
+  .screenshot-gallery{grid-auto-columns:76%;gap:16px}
+  .download-panel{margin-top:48px;padding:28px;align-items:flex-start;flex-direction:column}
+  .information-section{margin-top:48px}
+}
+@media(max-width:520px){.home .nav-links>a:not(.nav-download){display:none}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .home .button{transition:none}
+}

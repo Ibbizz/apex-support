@@ -4,50 +4,159 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#070a09">
-  <meta name="description" content="Official support and legal information for APEX - Race Tracker.">
-  <title>APEX - Race Tracker</title>
+  <meta name="description" content="Race schedules, results, standings and live timing where supported. Download APEX - Race Tracker free for iPhone.">
+  <meta name="apple-itunes-app" content="app-id=6817154466">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="APEX - Race Tracker | Free for iPhone">
+  <meta property="og:description" content="Seven championships. One app. Get APEX free on the App Store.">
+  <meta property="og:url" content="https://apexracetracker.com/">
+  <meta property="og:image" content="https://apexracetracker.com/assets/app-store/apex-icon.jpg">
+  <meta property="og:image:alt" content="APEX Race Tracker app icon">
+  <title>APEX - Race Tracker | Free for iPhone</title>
+  <link rel="canonical" href="https://apexracetracker.com/">
+  <link rel="icon" href="assets/app-store/apex-icon.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="assets/app-store/apex-icon.jpg">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="home.js" defer></script>
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"APEX - Race Tracker","url":"https://apexracetracker.com/","downloadUrl":"https://apps.apple.com/app/id6817154466","operatingSystem":"iOS","applicationCategory":"SportsApplication","image":"https://apexracetracker.com/assets/app-store/apex-icon.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"CAD","url":"https://apps.apple.com/app/id6817154466"}}
+  </script>
 </head>
-<body>
+<body class="home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
     <nav class="nav" aria-label="Primary">
       <a class="brand" href="./">APEX<span class="brand-dot">.</span></a>
       <div class="nav-links">
-        <a href="privacy/">Privacy</a>
-        <a href="terms/">Terms</a>
+        <a href="#screenshots">Screenshots</a>
         <a href="support/">Support</a>
+        <a class="nav-download" href="https://apps.apple.com/app/id6817154466">Download free</a>
       </div>
     </nav>
   </header>
-  <main>
+  <main id="main-content" class="home-main">
     <section class="hero">
-      <div class="eyebrow">APEX - Race Tracker</div>
-      <h1>Every race.<br>Every series.<br>One app.</h1>
-      <p class="hero-copy">Official support, privacy and legal information for APEX, a motorsport race tracker built to make schedules, results, standings and race weekends easier to follow.</p>
-      <div class="actions">
-        <a class="button primary" href="support/">Get support</a>
-        <a class="button" href="privacy/">Privacy Policy</a>
+      <div class="hero-content">
+        <div class="app-lockup">
+          <img src="assets/app-store/apex-icon.jpg" width="64" height="64" alt="APEX app icon" decoding="async">
+          <div>
+            <div class="eyebrow">APEX - Race Tracker</div>
+            <span class="free-label">Free to download</span>
+          </div>
+        </div>
+        <h1>Every race.<br>Every series.<br>One app.</h1>
+        <p class="hero-copy">Your racing, in one place. Follow schedules, results, standings and your favourites across seven championships, with live timing in supported sessions.</p>
+        <div class="actions">
+          <a class="app-store-link" href="https://apps.apple.com/app/id6817154466" aria-label="Download APEX - Race Tracker free on the App Store">
+            <img src="assets/app-store/app-store-badge.svg" width="180" height="60" alt="Download on the App Store">
+          </a>
+          <a class="button explore-link" href="#screenshots">Explore the app</a>
+        </div>
+        <p class="download-note">Free on the App Store. Available for iPhone.</p>
+      </div>
+      <div class="hero-art" aria-label="Preview of APEX race schedules and live timing">
+        <img class="hero-shot hero-shot-first" src="assets/app-store/01-races-640.webp" srcset="assets/app-store/01-races-640.webp 640w, assets/app-store/01-races-1206.webp 1206w" sizes="(max-width: 860px) 40vw, 210px" width="1206" height="2622" alt="APEX App Store screenshot showing race weekend schedules and session times" fetchpriority="high" decoding="async">
+        <img class="hero-shot hero-shot-second" src="assets/app-store/02-live-timing-640.webp" srcset="assets/app-store/02-live-timing-640.webp 640w, assets/app-store/02-live-timing-1206.webp 1206w" sizes="(max-width: 860px) 40vw, 210px" width="1206" height="2622" alt="APEX App Store screenshot showing supported F1 live timing, a track map and driver order" decoding="async">
       </div>
     </section>
-    <section class="grid" aria-label="APEX information">
+    <section class="championships" aria-label="Supported championships">
+      <p>Seven championships. Your time zone.</p>
+      <ul>
+        <li>Formula 1</li><li>MotoGP</li><li>NASCAR Cup</li><li>IndyCar</li><li>Formula E</li><li>WEC</li><li>WRC</li>
+      </ul>
+    </section>
+    <section id="screenshots" class="screenshots-section" aria-labelledby="screenshots-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Inside APEX</p>
+          <h2 id="screenshots-title">A closer look at race weekend.</h2>
+          <p>Browse the screenshots from our App Store listing.</p>
+        </div>
+        <div class="gallery-controls" hidden>
+          <button type="button" data-gallery-step="-1" aria-controls="screenshot-gallery" aria-label="Previous screenshots">Previous</button>
+          <button type="button" data-gallery-step="1" aria-controls="screenshot-gallery" aria-label="Next screenshots">Next</button>
+        </div>
+      </div>
+      <p id="gallery-help" class="gallery-help">Swipe or scroll to explore all seven. Select a screenshot to view it full size.</p>
+      <div id="screenshot-gallery" class="screenshot-gallery" role="region" aria-label="APEX App Store screenshots" aria-describedby="gallery-help" tabindex="0">
+        <figure>
+          <a href="assets/app-store/01-races-1206.webp" target="_blank" rel="noopener" aria-label="View race schedules screenshot full size, opens in a new tab">
+            <img src="assets/app-store/01-races-640.webp" srcset="assets/app-store/01-races-640.webp 640w, assets/app-store/01-races-1206.webp 1206w" sizes="(max-width: 640px) 76vw, (max-width: 1024px) 30vw, 260px" width="1206" height="2622" alt="Never miss a session: APEX race schedules and session times" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Race schedules</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/app-store/02-live-timing-1206.webp" target="_blank" rel="noopener" aria-label="View live timing screenshot full size, opens in a new tab">
+            <img src="assets/app-store/02-live-timing-640.webp" srcset="assets/app-store/02-live-timing-640.webp 640w, assets/app-store/02-live-timing-1206.webp 1206w" sizes="(max-width: 640px) 76vw, (max-width: 1024px) 30vw, 260px" width="1206" height="2622" alt="Live timing, every lap: supported F1 timing with a track map and driver order" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Supported live timing</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/app-store/03-championships-1206.webp" target="_blank" rel="noopener" aria-label="View championships screenshot full size, opens in a new tab">
+            <img src="assets/app-store/03-championships-640.webp" srcset="assets/app-store/03-championships-640.webp 640w, assets/app-store/03-championships-1206.webp 1206w" sizes="(max-width: 640px) 76vw, (max-width: 1024px) 30vw, 260px" width="1206" height="2622" alt="Every series, one app: APEX league browsing and NASCAR Cup standings" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Multiple championships</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/app-store/04-calendar-1206.webp" target="_blank" rel="noopener" aria-label="View season calendar screenshot full size, opens in a new tab">
+            <img src="assets/app-store/04-calendar-640.webp" srcset="assets/app-store/04-calendar-640.webp 640w, assets/app-store/04-calendar-1206.webp 1206w" sizes="(max-width: 640px) 76vw, (max-width: 1024px) 30vw, 260px" width="1206" height="2622" alt="The full season calendar: completed and upcoming Formula 1 weekends in APEX" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Season calendars</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/app-store/05-standings-1206.webp" target="_blank" rel="noopener" aria-label="View championship standings screenshot full size, opens in a new tab">
+            <img src="assets/app-store/05-standings-640.webp" srcset="assets/app-store/05-standings-640.webp 640w, assets/app-store/05-standings-1206.webp 1206w" sizes="(max-width: 640px) 76vw, (max-width: 1024px) 30vw, 260px" width="1206" height="2622" alt="Track the championship: Formula 1 driver and constructor standings in APEX" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Championship standings</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/app-store/06-driver-statistics-1206.webp" target="_blank" rel="noopener" aria-label="View driver statistics screenshot full size, opens in a new tab">
+            <img src="assets/app-store/06-driver-statistics-640.webp" srcset="assets/app-store/06-driver-statistics-640.webp 640w, assets/app-store/06-driver-statistics-1206.webp 1206w" sizes="(max-width: 640px) 76vw, (max-width: 1024px) 30vw, 260px" width="1206" height="2622" alt="Career stats at a glance: a driver profile with season and career statistics" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Driver statistics</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/app-store/07-following-1206.webp" target="_blank" rel="noopener" aria-label="View following screenshot full size, opens in a new tab">
+            <img src="assets/app-store/07-following-640.webp" srcset="assets/app-store/07-following-640.webp 640w, assets/app-store/07-following-1206.webp 1206w" sizes="(max-width: 640px) 76vw, (max-width: 1024px) 30vw, 260px" width="1206" height="2622" alt="Follow your favorites: followed series, races, drivers and teams together in APEX" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Your favourites</figcaption>
+        </figure>
+      </div>
+      <p class="coverage-note">Live timing and data availability vary by championship and session.</p>
+    </section>
+    <section class="download-panel" aria-labelledby="download-title">
+      <div>
+        <h2 id="download-title">Get APEX for iPhone.</h2>
+        <p>Free to download on the App Store.</p>
+      </div>
+      <a class="app-store-link" href="https://apps.apple.com/app/id6817154466" aria-label="Download APEX - Race Tracker free on the App Store">
+        <img src="assets/app-store/app-store-badge.svg" width="180" height="60" alt="Download on the App Store" loading="lazy">
+      </a>
+    </section>
+    <section class="information-section" aria-labelledby="information-title">
+      <h2 id="information-title">Support and information</h2>
+      <div class="grid information-grid">
       <a class="card" href="privacy/">
-        <h2>Privacy Policy</h2>
+        <h3>Privacy Policy</h3>
         <p>Learn how APEX handles local preferences, optional notifications, technical information and support requests.</p>
       </a>
       <a class="card" href="terms/">
-        <h2>Terms of Use</h2>
+        <h3>Terms of Use</h3>
         <p>Review the terms that govern use of the APEX mobile application and service.</p>
       </a>
       <a class="card" href="support/">
-        <h2>Support</h2>
+        <h3>Support</h3>
         <p>Contact APEX for app support, data corrections, privacy requests or rights concerns.</p>
       </a>
+      </div>
     </section>
   </main>
   <footer class="footer">
     <div class="footer-inner">
       <span>© 2026 APEX - Race Tracker</span>
       <div class="footer-links">
+        <a href="https://apps.apple.com/app/id6817154466">Download free</a>
         <a href="privacy/">Privacy</a>
         <a href="terms/">Terms</a>
         <a href="support/">Support</a>
